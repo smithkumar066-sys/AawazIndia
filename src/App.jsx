@@ -1,15 +1,7 @@
-import { testFirestore } from "./testFirestore";
+import Home from "./pages/Home";
 
 function App() {
-  return (
-    <div style={{ padding: "30px" }}>
-      <h1>AawazIndia Firestore Test</h1>
-
-      <button onClick={testFirestore}>
-        Firestore Test
-      </button>
-    </div>
-  );
+  return <Home />;
 }
 
 export default App;

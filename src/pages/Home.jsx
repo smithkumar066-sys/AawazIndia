@@ -415,4 +415,24 @@ function Home() {
 }
 
 
-export default Home;
+export default Home;async function addPost() {
+
+  if (name.trim() === "" || post.trim() === "") return;
+
+  const newPost = {
+    name: name,
+    photo: profilePhoto,
+    text: post,
+    image: image,
+    likes: 0,
+    comments: [],
+  };
+
+  await addDoc(collection(db, "posts"), newPost);
+
+  setPost("");
+  setImage("");
+
+  loadPosts();
+
+}
